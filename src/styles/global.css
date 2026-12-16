@@ -2,11 +2,11 @@
 
 @theme {
   --color-fondo: #111111;
-  --color-superficie: #1C1F1D;
-  --color-texto: #F5F1E5;
-  --color-texto-suave: #C8C2B0;
+  --color-superficie: #1c1f1d;
+  --color-texto: #f5f1e5;
+  --color-texto-suave: #c8c2b0;
   --color-borde: #287032;
-  --color-marca: #D4AF37;
+  --color-marca: #d4af37;
   --color-marca-contraste: #111111;
   --font-titulo: "Cinzel", serif;
   --font-cuerpo: "Montserrat", sans-serif;
@@ -59,7 +59,10 @@
     color: var(--color-texto);
   }
 
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-titulo);
   }
 }

@@ -18,7 +18,7 @@ const checks = [
   <ul class="grid gap-6 sm:grid-cols-2" data-revelar-cascada>
     {
       checks.map((check, indice) => (
-        <li class="rounded-marca bg-superficie p-6 shadow-marca borde-marca">
+        <li class="rounded-marca borde-marca bg-superficie p-6 shadow-marca">
           <p class="text-sm text-texto-suave">{String(indice + 1).padStart(2, "0")}</p>
           <h3 class="mt-2 text-2xl font-bold">{check.nombre}</h3>
           <p class="mt-2 text-texto-suave">{check.detalle}</p>

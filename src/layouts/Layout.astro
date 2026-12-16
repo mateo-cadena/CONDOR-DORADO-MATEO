@@ -1,13 +1,22 @@
 ---
-import '../styles/global.css';
-import Navbar from '../components/Navbar.astro';
-import Footer from '../components/Footer.astro';
+import "../styles/global.css";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
 
 interface Props {
   title?: string;
+  description?: string;
 }
 
-const { title = "Cóndor Dorado | Hidromiel Artesanal" } = Astro.props;
+const nombreSitio = "Cóndor Dorado";
+const descripcionPorDefecto =
+  "Hidromiel artesanal ecuatoriano elaborado con miel pura, guayusa y botánicos andinos.";
+
+const { title = `${nombreSitio} | Hidromiel Artesanal`, description = descripcionPorDefecto } =
+  Astro.props;
+
+const urlPagina = new URL(Astro.url.pathname, Astro.site).href;
+const imagenOG = new URL("/og.jpg", Astro.site).href;
 ---
 
 <!doctype html>
@@ -15,16 +24,27 @@ const { title = "Cóndor Dorado | Hidromiel Artesanal" } = Astro.props;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content={nombreSitio} />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={nombreSitio} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={urlPagina} />
+    <meta property="og:image" content={imagenOG} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
-  <body class="min-h-screen flex flex-col bg-[var(--color-bg)] text-[var(--color-text)] antialiased">
+  <body class="flex min-h-screen flex-col bg-(--color-bg) text-(--color-text)">
     <Navbar />
-    
-    <main class="flex-grow">
+    <main class="grow">
       <slot />
     </main>
-
     <Footer />
   </body>
 </html>
