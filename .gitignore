@@ -1,0 +1,21 @@
+# Cóndor Dorado - Mateo Cadena Suárez (Astro + TC1)
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+pack/
+*.bak
+*.tmps

@@ -1,0 +1,31 @@
+---
+/*
+  Sección de ayuda: las fases de trabajo (detalle en el PDF "Cómo trabajar").
+  Bórrala cuando construyas tu sitio.
+*/
+import Seccion from "../ui/Seccion.astro";
+
+const pasos = [
+  { titulo: "Plan", detalle: "Hazlo donde quieras con la guía del pack y entrégalo en PDF." },
+  { titulo: "Pack", detalle: "Con el plan aprobado, genera el brief y los prompts con la IA." },
+  { titulo: "Identidad", detalle: "Primer prompt: paleta, tipografías y forma." },
+  {
+    titulo: "Páginas",
+    detalle: "Un prompt por sección, en orden. Revisa cada una antes de seguir.",
+  },
+];
+---
+
+<Seccion id="pasos" etiqueta="02" titulo="Cómo empezar">
+  <ol class="grid gap-6 sm:grid-cols-2" data-revelar-cascada>
+    {
+      pasos.map((paso, indice) => (
+        <li class="rounded-marca p-6 borde-marca">
+          <p class="text-sm text-texto-suave">Paso {indice + 1}</p>
+          <h3 class="mt-2 text-xl font-bold">{paso.titulo}</h3>
+          <p class="mt-2 text-texto-suave">{paso.detalle}</p>
+        </li>
+      ))
+    }
+  </ol>
+</Seccion>

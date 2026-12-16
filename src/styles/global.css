@@ -1,0 +1,65 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-fondo: #111111;
+  --color-superficie: #1C1F1D;
+  --color-texto: #F5F1E5;
+  --color-texto-suave: #C8C2B0;
+  --color-borde: #287032;
+  --color-marca: #D4AF37;
+  --color-marca-contraste: #111111;
+  --font-titulo: "Cinzel", serif;
+  --font-cuerpo: "Montserrat", sans-serif;
+}
+
+@font-face {
+  font-family: "Cinzel";
+  src: url("../../pack/fuentes/Cinzel-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cinzel";
+  src: url("../../pack/fuentes/Cinzel-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../pack/fuentes/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../pack/fuentes/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../pack/fuentes/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-cuerpo);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-titulo);
+  }
+}

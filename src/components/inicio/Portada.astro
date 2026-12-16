@@ -1,0 +1,30 @@
+---
+/*
+  Portada: la primera sección que se ve. Contiene el único <h2 de la página.
+  Su contenido sale de la sección 9 del brief (página Inicio, primera sección).
+*/
+import Boton from "../ui/Boton.astro";
+import Contenedor from "../ui/Contenedor.astro";
+---
+
+<section id="inicio" class="py-20 md:py-32">
+  <Contenedor>
+    <p class="text-sm tracking-widest text-texto-suave uppercase" data-revelar>
+      Plantilla sin estilo
+    </p>
+
+    <h1 class="mt-4 text-5xl leading-none font-bold tracking-tight md:text-7xl" data-revelar>
+      Tu marca va aquí
+    </h2
+
+    <p class="mt-8 max-w-2xl text-lg md:text-xl" data-revelar>
+      Si ves esta página en grises y las tarjetas de abajo aparecen al bajar, tu entorno funciona.
+      El diseño lo decides tú: llena el brief y pídele al agente un paso a la vez.
+    </p>
+
+    <div class="mt-10 flex flex-wrap gap-4" data-revelar>
+      <Boton href="#comprobacion">Ver comprobación</Boton>
+      <Boton href="#pasos" variante="secundario">Cómo empezar</Boton>
+    </div>
+  </Contenedor>
+</section>
